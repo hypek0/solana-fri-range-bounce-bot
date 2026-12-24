@@ -1,4 +1,4 @@
-# Deterministic range-bounce strategy for bars-replay/v1.
+# Favor low-in-range bounces, and clear sells before placing buys.
 """Paper-trading range-position bounce over the bars-replay/v1 JSONL protocol.
 
 The strategy ranks symbols by their position in a trailing high-low range,
